@@ -1,0 +1,22 @@
+div{
+  margin-top: 200px;
+  align-items: center;
+  text-align: center;
+}
+button{
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button:hover{
+  background-color: #013504;
+}   
+*{
+
+  background-color: rgb(247, 18, 231);
+}
